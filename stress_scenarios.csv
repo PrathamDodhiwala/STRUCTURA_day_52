@@ -1,0 +1,19 @@
+scenario,pd_mult,recovery_mult,cpr_mult,rate_shift,correlation,reserve_scale,oc_trigger,ic_trigger,sector,sector_pd_mult,repayment_mode
+Base,1,1,1,0,0.18,1,1.06,1.15,ALL,1,sequential
+Recession,1.6,0.85,0.8,0,0.18,1,1.06,1.15,ALL,1,sequential
+Severe recession,2.8,0.65,0.55,0,0.18,1,1.06,1.15,ALL,1,sequential
+Rates up,1,1,1,0.025,0.18,1,1.06,1.15,ALL,1,sequential
+Rates down,1,1,1,-0.025,0.18,1,1.06,1.15,ALL,1,sequential
+Default surge,2,1,1,0,0.18,1,1.06,1.15,ALL,1,sequential
+Low recovery,1,0.5,1,0,0.18,1,1.06,1.15,ALL,1,sequential
+Rapid prepay,1,1,3,0,0.18,1,1.06,1.15,ALL,1,sequential
+Slow prepay,1,1,0.2,0,0.18,1,1.06,1.15,ALL,1,sequential
+Property deterioration,1,1,1,0,0.18,1,1.06,1.15,Real estate,3,sequential
+Corporate deterioration,1,1,1,0,0.18,1,1.06,1.15,Corporate loan,2.5,sequential
+Correlation surge,1,1,1,0,0.45,1,1.06,1.15,ALL,1,sequential
+Reserve depletion,1,1,1,0,0.18,0,1.06,1.15,ALL,1,sequential
+OC IC trigger breach,1,1,1,0,0.18,1,1.4,2.5,ALL,1,sequential
+Combined adverse,3,0.5,0.4,-0.02,0.45,0,1.15,1.4,ALL,1,sequential
+Pro rata,1,1,1,0,0.18,1,1.06,1.15,ALL,1,pro-rata
+No defaults,0,1,1,0,0.18,1,1.06,1.15,ALL,1,sequential
+No prepayment,1,1,0,0,0.18,1,1.06,1.15,ALL,1,sequential

@@ -1,0 +1,5 @@
+tranche,priority,principal_inr_m,annual_coupon,attachment,detachment,subordination,initial_credit_enhancement,discount_rate,initial_investment_inr_m
+Senior,1,1752.04921515,0.06,0.35,1,0.32,0.35,0.075,1752.04921515
+Mezzanine,2,404.319049649,0.08,0.2,0.35,0.17,0.2,0.1,404.319049649
+Junior,3,269.546033099,0.1,0.1,0.2,0.07,0.1,0.14,269.546033099
+Equity,4,188.68222317,0,0.03,0.1,0,0.03,0.2,296.500636409

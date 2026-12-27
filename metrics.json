@@ -1,0 +1,11 @@
+{
+  "pool_inr_m": 2695.4603309933564,
+  "loans": 300,
+  "borrowers": 285,
+  "horizon": 66,
+  "scenarios": 18,
+  "validation": 934,
+  "cash_max": 3.907985046680551e-14,
+  "note_max": 4.547473508864641e-13,
+  "asset_max": 6.821210263296962e-13
+}

@@ -1,0 +1,97 @@
+# Verification — reference generation and saved files
+
+Performed by verify.py; application tests are deliberately pending. Numeric discrepancies expressed in INR M unless identified otherwise.
+
+- CSV concentration.csv: 306 rows × 5 columns; parsed
+- CSV credit_enhancement.csv: 1188 rows × 14 columns; parsed
+- CSV expected_tranche_risk.csv: 72 rows × 13 columns; parsed
+- CSV expected_tranche_valuation.csv: 72 rows × 17 columns; parsed
+- CSV loan_monthly_cashflows.csv: 19800 rows × 11 columns; parsed
+- CSV loan_pool.csv: 300 rows × 19 columns; parsed
+- CSV monte_carlo_pool_losses.csv: 20000 rows × 2 columns; parsed
+- CSV monthly_cashflows.csv: 1188 rows × 14 columns; parsed
+- CSV source/borrower_master.csv: 1200 rows × 8 columns; parsed
+- CSV source/credit_facilities.csv: 2400 rows × 11 columns; parsed
+- CSV source/expected_lgd_results.csv: 2400 rows × 4 columns; parsed
+- CSV source/expected_pd_results.csv: 1200 rows × 9 columns; parsed
+- CSV stress_scenarios.csv: 18 rows × 12 columns; parsed
+- CSV stress_summary.csv: 18 rows × 11 columns; parsed
+- CSV tranche_cashflows.csv: 4752 rows × 13 columns; parsed
+- CSV tranche_structure.csv: 4 rows × 10 columns; parsed
+- CSV validation_cases.csv: 934 rows × 9 columns; parsed
+- CSV waterfall_schedules.csv: 1188 rows × 29 columns; parsed
+- Unique keys loan_id: 300
+- Unique keys scenario,month: 1188
+- Unique keys scenario,month: 1188
+- Unique keys scenario,month,tranche: 4752
+- Unique keys loan_id,month: 19800
+- Unique keys scenario,tranche: 72
+- Unique keys scenario,tranche: 72
+- Unique keys test_id: 934
+- Unique keys scenario: 18
+- Asset rollforward saved CSV: 9.069935913430527e-09
+- Recovery rollforward saved CSV: 8.999734291137429e-10
+- Cash rollforward saved CSV: 7.499920684495009e-10
+- Tranche rollforward saved CSV: 8.999904821394011e-09
+- Lifetime tranche rollforward: 8.999876399684581e-10
+- Loan detail aggregate opening: 4.919911589240655e-09
+- Loan detail aggregate scheduled: 4.5636738832399715e-10
+- Loan detail aggregate defaults: 4.432365585671505e-11
+- Loan detail aggregate prepayments: 4.899902705801651e-11
+- Loan detail aggregate interest: 4.916245188724133e-11
+- Loan detail aggregate recovery: 4.6265213882179523e-11
+- Loan detail aggregate new_recovery: 4.6265213882179523e-11
+- Loan detail aggregate net_loss: 2.3531399051535118e-11
+- Loan detail aggregate closing: 4.919911589240655e-09
+- Application test fields pending: 934
+- Baseline MC mean vs analytical, z-score: -0.055098767481525326
+- MC tranche mean Senior: 0.0
+- MC tranche ES Senior: 0.0
+- MC tranche mean Mezzanine: 2.381428387820961e-13
+- MC tranche ES Mezzanine: 2.3812063432160357e-11
+- MC tranche mean Junior: 6.048495038157853e-13
+- MC tranche ES Junior: 1.2005330063402653e-10
+- MC tranche mean Equity: 3.659295089164516e-11
+- MC tranche ES Equity: 0.0
+- financial_model sheets/formulas: 35 / 7898
+- Excel vs CSV Senior principal: 4.770299710799009e-10
+- Excel vs CSV Senior interest: 4.4067860471841414e-10
+- Excel vs CSV Senior principal_paid: 4.777120921062306e-10
+- Excel vs CSV Senior write_down: 0.0
+- Excel vs CSV Senior terminal_balance: 0.0
+- Excel vs CSV Senior pv: 9.097220754483715e-10
+- Excel vs CSV Senior annual_effective_irr: 3.7346228193291253e-10
+- Excel vs CSV Senior wal_months_paid_only: 3.702815831729822e-11
+- Excel vs CSV Mezzanine principal: 1.1010570233338512e-10
+- Excel vs CSV Mezzanine interest: 3.4492586564738303e-10
+- Excel vs CSV Mezzanine principal_paid: 1.1010570233338512e-10
+- Excel vs CSV Mezzanine write_down: 0.0
+- Excel vs CSV Mezzanine terminal_balance: 0.0
+- Excel vs CSV Mezzanine pv: 6.14363671047613e-10
+- Excel vs CSV Mezzanine annual_effective_irr: 6.078795938835313e-10
+- Excel vs CSV Mezzanine wal_months_paid_only: 1.3865530945622595e-10
+- Excel vs CSV Junior principal: 7.338485374930315e-11
+- Excel vs CSV Junior interest: 3.7681502362829633e-10
+- Excel vs CSV Junior principal_paid: 7.338485374930315e-11
+- Excel vs CSV Junior write_down: 0.0
+- Excel vs CSV Junior terminal_balance: 0.0
+- Excel vs CSV Junior pv: 2.6074076231452636e-10
+- Excel vs CSV Junior annual_effective_irr: 5.157085453122434e-10
+- Excel vs CSV Junior wal_months_paid_only: 2.4853363811416784e-10
+- Excel vs CSV Equity principal: 5.1386450650170445e-11
+- Excel vs CSV Equity interest: 0.0
+- Excel vs CSV Equity principal_paid: 3.987409513683815e-09
+- Excel vs CSV Equity write_down: 4.7359662858070806e-09
+- Excel vs CSV Equity terminal_balance: 0.0
+- Excel vs CSV Equity pv: 2.6518023332755547e-09
+- Excel vs CSV Equity annual_effective_irr: 6.395119017676976e-10
+- Excel vs CSV Equity wal_months_paid_only: 2.327027459614328e-10
+- Excel Cash Audit C: 2.842170943040401e-14
+- Excel Cash Audit D: 2.842170943040401e-14
+- Excel Cash Audit E: 0.0
+- Excel Pool Audit C: 7.929884304758161e-09
+- Excel Pool Audit D: 2.00003569261753e-10
+- financial_validation sheets/formulas: 1 / 0
+- data_dictionary sheets/formulas: 1 / 0
+
+Excel base model recalculated in Artifact Tool and reprised with fee changed from 0.5% to 1% then restored. Base tranche outputs match CSV references. Excel native desktop recalculation not executed. Spreadsheet previews inspected; Word BRD rendered. Monte Carlo model is one-year static, not a stochastic monthly waterfall. Early amortisation is reversible monthly. Invalid input fixtures require app-side validation.
